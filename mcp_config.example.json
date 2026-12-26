@@ -1,0 +1,15 @@
+{
+  "mcpServers": {
+    "video-translator": {
+      "serverUrl": "http://127.0.0.1:8765/mcp",
+      "tools": {
+        "get_recent_transcript": { "eager": true },
+        "search_transcript": { "eager": true },
+        "capture_video_frame": { "eager": true },
+        "push_overlay_subtitle": { "eager": true },
+        "update_glossary": { "eager": true },
+        "add_vocab_word": { "eager": true }
+      }
+    }
+  }
+}

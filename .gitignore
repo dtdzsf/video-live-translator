@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-of-*/
+data/
+config.json
+*.egg-info/
+dist/
+build/
+migration_logs/
+CHAT_HISTORY.md
+HANDOFF_TO_LOCAL_ANTIGRAVITY.md

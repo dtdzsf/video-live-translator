@@ -1,0 +1,21 @@
+# Core MCP & HTTP
+mcp>=1.8.0
+uvicorn>=0.30.0
+starlette>=0.38.0
+httpx>=0.27.0
+
+# Numerical & Screen Capture
+numpy>=1.26.0
+Pillow>=10.0.0
+mss>=9.0.1
+
+# Desktop Floating Overlay UI & Global Hotkeys
+PySide6>=6.7.0
+pynput>=1.7.7
+
+# Real-time Speech Recognition (ASR) & Offline OCR
+faster-whisper>=1.0.3
+rapidocr-onnxruntime>=1.3.24
+
+# Windows System Audio Loopback (WASAPI - no virtual audio cable needed)
+pyaudiowpatch>=0.2.12.6; sys_platform == "win32"
